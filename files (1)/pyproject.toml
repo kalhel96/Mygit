@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mygit"
+version = "0.1.0"
+description = "A minimal but practical version control system inspired by Git internals."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+mygit = "mygit.cli:main"
+
+[tool.setuptools]
+packages = ["mygit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
